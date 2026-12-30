@@ -1,0 +1,48 @@
+{
+ "repo": "40000-streets-apis-for-agents-by-agentpopulation",
+ "title": "Streets and centrelines API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 40482,
+ "unique_urls": 40482,
+ "services": 5741,
+ "formats": {
+  "json": 39783,
+  "xml": 301,
+  "geojson": 176,
+  "csv": 222
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 17789,
+  "Government & Open Data": 14407,
+  "Transport & Mobility": 3921,
+  "Environment": 1324,
+  "Hydrology & Oceans": 899,
+  "Weather & Climate": 664,
+  "Health": 325,
+  "Energy": 324,
+  "Hazards": 297,
+  "Statistics & Economy": 233,
+  "Aviation": 154,
+  "Finance": 68,
+  "Maritime": 60,
+  "Science": 17
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `street, streets, centerline, centerlines, centreline`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Streets_and_centrelines_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 40482
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
